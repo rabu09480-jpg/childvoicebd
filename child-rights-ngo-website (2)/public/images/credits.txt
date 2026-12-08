@@ -1,0 +1,24 @@
+ChildVoice Bangladesh: illustrative photography
+
+These locally optimized images are the photographs already used in the
+demonstration content library. They do not identify programme participants
+or document verified ChildVoice activities.
+
+Image           Photographer                  Original Pexels photograph
+hero.webp       Kunal Lakhotia                 https://www.pexels.com/photo/20556421/
+classroom.webp  Yogendra Singh                 https://www.pexels.com/photo/3231359/
+learning.webp   Sagar Sintan                   https://www.pexels.com/photo/17149627/
+girls.webp      Satyabrata Maiti               https://www.pexels.com/photo/14370665/
+teacher.webp    Fahad Puthawala                https://www.pexels.com/photo/22616347/
+play.webp       Dev Raj                       https://www.pexels.com/photo/11344264/
+friends.webp    Nakib Ifsan                    https://www.pexels.com/photo/37365936/
+workshop.webp   Kartik Das                     https://www.pexels.com/photo/19799772/
+community.webp  Mirza Sifat Ahmed              https://www.pexels.com/photo/19349336/
+nutrition.webp  Mohd. Ashabul Haque Nannu       https://www.pexels.com/photo/16039757/
+climate.webp    Galib Rahman Nadim             https://www.pexels.com/photo/39037915/
+students.webp   Aminul Islam Bulbul            https://www.pexels.com/photo/32628278/
+joy.webp        Pritom Ghosh                   https://www.pexels.com/photo/36324133/
+desk.webp       Qui Tran                       https://www.pexels.com/photo/33168452/
+schoolboys.webp Zomlien Neihsiel               https://www.pexels.com/photo/33313769/
+
+Source licensing: https://www.pexels.com/license/
